@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/datetimepickermodal.tsx","./src/components/summarycard.tsx","./src/components/transactionitem.tsx","./src/db/index.ts","./src/pages/add.tsx","./src/pages/dashboard.tsx","./src/pages/edit.tsx","./src/pages/home.tsx","./src/utils/currency.ts","./src/utils/store.ts"],"version":"5.9.3"}
